@@ -1,0 +1,13 @@
+Sprint :
+A Sprint is a short, fixed time period (usually 1–2 weeks) in which a 
+team works to complete a set of tasks or features.
+Sprint Timeline:
+----------------
+The Sprint Timeline helps the development team by providing a clear
+structure and schedule for completing work within a fixed time period.
+It guides the team from planning tasks at the beginning of the sprint 
+to delivering a working product at the end. By following this timeline,
+the team can manage time effectively, track daily progress through
+meetings, and stay focused on their goals. It also improves 
+communication among team members and allows them to identify and solve
+problems quickly.

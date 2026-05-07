@@ -1,0 +1,28 @@
+Purpose of creating a project in Jira:
+----------------------------------------
+1.Organize work → All tasks, bugs, and features are stored in one place
+2.Track progress → You can see what is To Do, In Progress, Done
+3.Manage team work → Assign tasks to team members
+4.Plan sprints (Agile) → Manage backlog and iterations
+5.Improve collaboration → Everyone knows their work and status
+
+Basic Steps to Create a Project in Jira:
+-----------------------------------------
+1.Login to Jira
+Open Jira and sign in
+2.Go to Projects
+Click on “Projects” in the menu
+3.Click “Create Project”
+Choose project type:
+Scrum
+Kanban
+Basic
+4.Select Template
+Example: Scrum (for Agile), Kanban (continuous work)
+5.Enter Project Details
+Project Name
+Project Key (short name)
+6.Choose Settings
+Select team-managed or company-managed
+7.Click Create
+Your project is ready 

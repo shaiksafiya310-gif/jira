@@ -1,0 +1,21 @@
+difference between an Epic and a User Story:
+--------------------------------------------
+Epic:
+A large requirement or big feature
+Cannot be completed in one sprint
+Broken into multiple user stories
+Example (Epic):
+“Build an online shopping system”
+
+User Story:
+A small, specific requirement
+Can be completed in one sprint
+Derived from an Epic
+Example (User Story):
+“As a user, I want to add products to the cart so that I can buy them later.”
+
+Epic	                      User Story
+Large task	            Small task
+Takes multiple sprints	Completed in one sprint
+High-level description	Detailed requirement
+Divided into stories	Part of an epic

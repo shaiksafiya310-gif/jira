@@ -1,0 +1,12 @@
+Key Responsibilities of a Scrum Master:
+---------------------------------------
+The Scrum Master is responsible for helping the team work effectively and follow Agile principles.
+--------------------------------------------------------------------------------------------------
+
+1.Guides the team in understanding and applying Scrum properly
+2.Organizes and manages meetings like daily stand-ups and sprint planning
+3.Identifies and solves problems that slow down the team
+4.Acts as a bridge between the team and stakeholders
+5.Encourages teamwork and collaboration
+6.Monitors progress and ensures work is completed on time
+7.Helps improve team performance through feedback and learning

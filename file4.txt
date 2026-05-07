@@ -1,0 +1,7 @@
+difference between Board and Backlog in Jira:
+---------------------------------------------
+Backlog	            Board
+Stores all tasks	Shows active tasks
+Used for planning	Used for tracking
+Future work	Current work
+No status columns	Has status columns
